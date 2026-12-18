@@ -12,8 +12,7 @@ object Brand {
     val tinta = Color(0xFF180F2C)
 
     const val credit = "by d3v.k0"
-    const val activity = "Pecera del WiFi"
-    const val eventLine = "BugCON 2026"
+    const val activity = "Wardriving"
     const val villageLine = "RF Village MX"
     const val launcherName = "Wardriving"
 }

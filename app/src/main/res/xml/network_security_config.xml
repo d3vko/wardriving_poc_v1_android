@@ -11,7 +11,9 @@
             <certificates src="system" />
         </trust-anchors>
         <pin-set>
+            <pin digest="SHA-256">qedxLGeNKjCxSDK6oj4VmvU8BNM6qtV2Ben4UxjoBQE=</pin>
             <pin digest="SHA-256">VUwGnQVqxR8x/NGJqYOufLnpjwBR3B6RCI2AsBduMXQ=</pin>
+            <pin digest="SHA-256">s/tdAOmUzd8syaTuqfgGvFcn6DzA5Cmb+Vby1ST+U3Y=</pin>
             <pin digest="SHA-256">brzvtCELCIZUo4sD/qPX0ccRtPsd3DY6RfmxpOU9oB4=</pin>
             <pin digest="SHA-256">diGVwiVYbubAI3RW4hB9xU8e/CH2GnkuvVFZE8zmgzI=</pin>
         </pin-set>

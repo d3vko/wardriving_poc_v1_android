@@ -16,8 +16,8 @@ android {
         applicationId = "com.d3vk0.wardriving.rf.village.mx"
         minSdk = 26
         targetSdk = 34
-        versionCode = configInt("APP_VERSION_CODE", 6)
-        versionName = configValue("APP_VERSION_NAME", "0.1.2")
+        versionCode = configInt("APP_VERSION_CODE", 7)
+        versionName = configValue("APP_VERSION_NAME", "0.1.3")
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
 

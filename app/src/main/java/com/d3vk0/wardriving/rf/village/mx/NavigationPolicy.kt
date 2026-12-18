@@ -4,7 +4,7 @@ internal const val FIELD_START_ROUTE = "live"
 internal const val AUTHENTICATED_START_ROUTE = FIELD_START_ROUTE
 
 internal val FIELD_NAVIGATION_ITEMS = listOf(
-    "live" to "Pecera",
+    "live" to "Live",
     "dashboard" to "Panel",
     "sessions" to "Sesiones",
     "export" to "Exportar",

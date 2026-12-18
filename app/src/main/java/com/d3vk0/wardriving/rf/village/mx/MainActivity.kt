@@ -172,7 +172,7 @@ private fun WardrivingApp(uiState: MainUiState, viewModel: MainViewModel) {
                     Column {
                         Text(Brand.activity)
                         Text(
-                            Brand.launcherName,
+                            Brand.villageLine,
                             style = MaterialTheme.typography.labelSmall,
                             color = Brand.crema.copy(alpha = 0.7f),
                         )
@@ -416,7 +416,7 @@ private fun LoginScreen(
     Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
         Text("Entrar", style = MaterialTheme.typography.headlineMedium)
         Text(
-            "Opcional: puedes escanear sin cuenta. El JWT sirve para subir a la pecera.",
+            "Opcional: puedes escanear sin cuenta. El JWT sirve para subir las capturas.",
             style = MaterialTheme.typography.bodyMedium,
         )
         OutlinedTextField(identifier, { identifier = it }, label = { Text("Usuario o email") }, modifier = Modifier.fillMaxWidth())
@@ -513,7 +513,7 @@ private fun EventBanner(
     val welcome = if (!username.isNullOrBlank()) {
         "Bienvenido, $username"
     } else {
-        "Entra para subir a la pecera"
+        "Entra para subir las capturas"
     }
     Card(
         modifier = Modifier.fillMaxWidth(),
@@ -533,7 +533,7 @@ private fun EventBanner(
             )
             Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(2.dp)) {
                 Text(Brand.activity, style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.SemiBold)
-                Text("${Brand.villageLine} · ${Brand.eventLine}", style = MaterialTheme.typography.bodySmall)
+                Text(Brand.villageLine, style = MaterialTheme.typography.bodySmall)
                 Text(welcome, style = MaterialTheme.typography.bodyMedium, color = Brand.lima)
                 if (!authenticated) {
                     TextButton(onClick = onOpenLogin) { Text("Entrar") }

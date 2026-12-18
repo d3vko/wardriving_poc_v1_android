@@ -54,6 +54,7 @@ interface WardrivingDao {
             AND longitude IS NOT NULL
             AND (:sessionId IS NULL OR sessionId = :sessionId)
         ORDER BY timestamp DESC
+        LIMIT 500
         """,
     )
     fun observeGeolocatedWifiBleSamples(sessionId: String?): Flow<List<WifiBleSampleEntity>>
@@ -65,6 +66,7 @@ interface WardrivingDao {
             AND longitude IS NOT NULL
             AND (:sessionId IS NULL OR sessionId = :sessionId)
         ORDER BY timestamp DESC
+        LIMIT 500
         """,
     )
     fun observeGeolocatedLteSamples(sessionId: String?): Flow<List<LteSampleEntity>>
